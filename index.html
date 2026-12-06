@@ -11,7 +11,7 @@
 <link rel="icon" href="images/mira-face.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #faf5f0; --surface: #ffffff; --tan: #e8d3c3; --text: #231c1a; --muted: #6d5d55;
@@ -30,7 +30,7 @@
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 500 19px/1.6 "Cormorant Garamond", Georgia, serif; -webkit-font-smoothing: antialiased; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   img { max-width: 100%; display: block; }
   .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
@@ -51,7 +51,7 @@
   .hero { padding: 72px 0 80px; }
   .hero .wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; }
   .hero h1 { font-size: clamp(40px, 6vw, 66px); margin: 14px 0 22px; }
-  .hero p.lede { font-size: 22px; font-style: italic; color: var(--muted); max-width: 52ch; margin: 0 0 30px; }
+  .hero p.lede { font-size: 19px; color: var(--muted); max-width: 52ch; margin: 0 0 30px; }
   .hero-photo { position: relative; }
   .hero-photo img { height: auto; max-height: 620px; border-radius: 200px 200px var(--radius) var(--radius); aspect-ratio: 4/5; object-fit: cover; object-position: center 18%; width: 100%; background: var(--tan); }
   .badge { position: absolute; left: -18px; bottom: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; box-shadow: 0 12px 30px rgba(0,0,0,.1); font-size: 14px; }
@@ -67,26 +67,26 @@
   section { padding: 80px 0; border-top: 1px solid var(--line); }
   .section-head { margin-bottom: 40px; max-width: 64ch; }
   .section-head h2 { font-size: clamp(30px, 4vw, 44px); margin: 10px 0 12px; }
-  .section-head p { color: var(--muted); margin: 0; font-size: 20px; }
+  .section-head p { color: var(--muted); margin: 0; font-size: 17px; }
 
   /* Services */
-  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
   .service { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
   .service .ico { width: 40px; height: 40px; border-radius: 10px; background: var(--soft); color: var(--accent); display: grid; place-items: center; font-size: 20px; margin-bottom: 14px; }
   .service h3 { font-size: 20px; margin-bottom: 6px; }
-  .service p { color: var(--muted); margin: 0; font-size: 18px; }
+  .service p { color: var(--muted); margin: 0; font-size: 15px; }
 
   /* Projects */
   .project { padding: 44px 0; border-top: 1px solid var(--line); }
   .project:first-of-type { border-top: 0; padding-top: 0; }
   .project-head { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; margin-bottom: 26px; align-items: start; }
   .project-head h3 { font-size: clamp(26px, 3vw, 34px); margin: 6px 0 10px; }
-  .project-head .client { color: var(--muted); font-size: 18px; font-style: italic; margin: 0; }
+  .project-head .client { color: var(--muted); font-size: 15px; margin: 0; }
   .project-head p { margin: 0 0 12px; color: var(--muted); }
   .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
   .tag { font-size: 12px; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: var(--soft); color: var(--accent); }
   .did { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
-  .did li { padding-left: 22px; position: relative; color: var(--text); font-size: 18px; }
+  .did li { padding-left: 22px; position: relative; color: var(--text); font-size: 15px; }
   .did li::before { content: "✦"; position: absolute; left: 0; color: var(--accent); font-size: 12px; top: 3px; }
   .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 14px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; scrollbar-width: thin; align-items: start; }
   .gallery button { all: unset; cursor: zoom-in; scroll-snap-align: start; border-radius: 10px; overflow: hidden; background: var(--tan); box-shadow: 0 6px 18px rgba(0,0,0,.08); transition: transform .2s; }
@@ -100,11 +100,11 @@
   .reels figure { margin: 0; scroll-snap-align: start; }
   .reels video { width: 100%; aspect-ratio: 9/16; object-fit: cover; border-radius: 12px; background: #000; display: block; }
   .reels figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
-  .reels figcaption b { display: block; color: var(--text); font-family: "Cormorant Garamond", Georgia, serif; font-size: 19px; font-weight: 600; letter-spacing: 0; text-transform: none; }
+  .reels figcaption b { display: block; color: var(--text); font-size: 15px; font-weight: 600; }
   /* About */
   .about { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start; }
   .about-photo img { border-radius: var(--radius); aspect-ratio: 4/5; object-fit: cover; object-position: center 15%; width: 100%; }
-  .about p { color: var(--muted); font-size: 20px; margin: 0 0 16px; }
+  .about p { color: var(--muted); font-size: 17px; margin: 0 0 16px; }
   .about p strong { color: var(--text); font-weight: 600; }
   .skills { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
   .skills li { border: 1px solid var(--line); padding: 6px 14px; border-radius: 999px; font-size: 14px; background: var(--surface); }
@@ -114,19 +114,19 @@
   .role { display: grid; grid-template-columns: 190px 1fr; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--line); }
   .role:last-child { border-bottom: 0; }
   .role .when { color: var(--muted); font-size: 14px; padding-top: 3px; }
-  .role h3 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 23px; font-weight: 600; }
+  .role h3 { font-family: Inter, sans-serif; font-size: 18px; font-weight: 600; }
   .role .org { color: var(--accent); font-weight: 500; }
-  .role p { color: var(--muted); margin: 6px 0 0; font-size: 18px; }
+  .role p { color: var(--muted); margin: 6px 0 0; font-size: 15px; }
   .edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 36px; }
   .edu div { background: var(--soft); border-radius: var(--radius); padding: 20px 22px; }
   .edu b { display: block; font-family: Fraunces, serif; font-size: 18px; }
-  .edu span { color: var(--muted); font-size: 17px; }
+  .edu span { color: var(--muted); font-size: 14px; }
 
   /* Contact */
   .contact { text-align: center; }
   .contact img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin: 0 auto 20px; border: 3px solid var(--surface); box-shadow: 0 6px 18px rgba(0,0,0,.12); }
   .contact h2 { font-size: clamp(32px, 5vw, 52px); margin-bottom: 14px; }
-  .contact p { color: var(--muted); margin: 0 auto 30px; max-width: 50ch; font-size: 20px; }
+  .contact p { color: var(--muted); margin: 0 auto 30px; max-width: 50ch; font-size: 17px; }
   .contact .btns { justify-content: center; }
   .socials { display:flex; justify-content:center; gap:22px; margin-top:28px; flex-wrap:wrap; }
   .socials a { color:var(--muted); text-decoration:none; font-weight:500; }
@@ -156,12 +156,6 @@
     .stats b { font-size: 24px; }
   }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
-  /* small UI labels in a light, airy sans */
-  .eyebrow, .tag, nav a, .btn, .hint, .reels figcaption, .skills li, .role .when, footer, .badge, .stats div, dialog .lb-bar, .socials a { font-family: Jost, system-ui, sans-serif; font-weight: 400; }
-  .eyebrow { font-weight: 500; letter-spacing: .2em; font-size: 12px; }
-  .tag { font-weight: 500; letter-spacing: .04em; }
-  .btn { font-weight: 500; letter-spacing: .03em; }
-  nav a { letter-spacing: .03em; }
   /* soft effects */
   .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
   .reveal.in { opacity: 1; transform: none; }
@@ -355,6 +349,11 @@
           </div>
         </div>
         <div class="gallery" data-name="US client · Law firm">
+          <button><img src="images/gllg-09.jpg" alt="Law firm post: Your business is growing. Is your legal foundation growing too?" loading="lazy"></button>
+          <button><img src="images/gllg-10.jpg" alt="Law firm post: Confidence begins with knowing your options" loading="lazy"></button>
+          <button><img src="images/gllg-11.jpg" alt="Law firm post: A family can change without losing its foundation" loading="lazy"></button>
+          <button><img src="images/gllg-12.jpg" alt="Law firm post: Election Day" loading="lazy"></button>
+          <button><img src="images/gllg-13.jpg" alt="Law firm post: Before you renovate, read the contract carefully" loading="lazy"></button>
           <button><img src="images/gllg-01.jpg" alt="Law firm post: The future of those you love deserves a plan" loading="lazy"></button>
           <button><img src="images/gllg-02.jpg" alt="Law firm post: Receiving family court papers can feel scary" loading="lazy"></button>
           <button><img src="images/gllg-03.jpg" alt="Law firm post: Who decides if Mom can't?" loading="lazy"></button>
@@ -384,6 +383,9 @@
         <figure><video src="reels/why-join-rich-witch.mp4" poster="reels/why-join-rich-witch.jpg" controls playsinline preload="none"></video><figcaption><b>Why join the program?</b>AUS client · Personal brand</figcaption></figure>
         <figure><video src="reels/jan-decision.mp4" poster="reels/jan-decision.jpg" controls playsinline preload="none"></video><figcaption><b>You don't need to wait for January</b>AUS client · Personal brand</figcaption></figure>
         <figure><video src="reels/witch-history.mp4" poster="reels/witch-history.jpg" controls playsinline preload="none"></video><figcaption><b>The most dangerous thing wasn't magic</b>AUS client · Personal brand</figcaption></figure>
+        <figure><video src="reels/ex-texts-christmas.mp4" poster="reels/ex-texts-christmas.jpg" controls playsinline preload="none"></video><figcaption><b>Your ex texts on Christmas Eve</b>US client · Law firm</figcaption></figure>
+        <figure><video src="reels/married-spouse.mp4" poster="reels/married-spouse.jpg" controls playsinline preload="none"></video><figcaption><b>"I'm married, so everything goes to my spouse"</b>US client · Law firm</figcaption></figure>
+        <figure><video src="reels/radio-show-promo.mp4" poster="reels/radio-show-promo.jpg" controls playsinline preload="none"></video><figcaption><b>Radio show promo</b>US client · Nonprofit</figcaption></figure>
       </div>
       <p class="hint">Scroll sideways for more →</p>
     </div>
@@ -402,6 +404,7 @@
         <div class="service"><div class="ico">✎</div><h3>Premium content</h3><p>Graphics, carousels, reel scripts and captions written in your brand's voice, ready to schedule.</p></div>
         <div class="service"><div class="ico">◎</div><h3>Executive & CEO support</h3><p>Calendar, inbox, client relationships and priorities handled, so you can stay focused on growth.</p></div>
         <div class="service"><div class="ico">⚙</div><h3>Operations & systems</h3><p>SOPs, workflows, payroll, hiring and team management that keep the business running smoothly.</p></div>
+        <div class="service"><div class="ico">❖</div><h3>Online business management & consulting</h3><p>Hands-on running of your online business plus strategic advice: projects, team, tools and launches, with a clear plan for what to fix first.</p></div>
       </div>
     </div>
   </section>
