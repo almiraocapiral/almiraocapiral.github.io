@@ -88,7 +88,7 @@
   .did { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
   .did li { padding-left: 22px; position: relative; color: var(--text); font-size: 15px; }
   .did li::before { content: "✦"; position: absolute; left: 0; color: var(--accent); font-size: 12px; top: 3px; }
-  .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 14px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+  .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 14px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; scrollbar-width: thin; align-items: start; }
   .gallery button { all: unset; cursor: zoom-in; scroll-snap-align: start; border-radius: 10px; overflow: hidden; background: var(--tan); box-shadow: 0 6px 18px rgba(0,0,0,.08); transition: transform .2s; }
   .gallery button:hover { transform: translateY(-3px); }
   .gallery button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
@@ -96,6 +96,11 @@
   .gallery .tall img { aspect-ratio: 9/16; }
   .hint { font-size: 13px; color: var(--muted); margin-top: 6px; }
 
+  .reels { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 16px; overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x mandatory; }
+  .reels figure { margin: 0; scroll-snap-align: start; }
+  .reels video { width: 100%; aspect-ratio: 9/16; object-fit: cover; border-radius: 12px; background: #000; display: block; }
+  .reels figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .reels figcaption b { display: block; color: var(--text); font-size: 15px; font-weight: 600; }
   /* About */
   .about { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start; }
   .about-photo img { border-radius: var(--radius); aspect-ratio: 4/5; object-fit: cover; object-position: center 15%; width: 100%; }
@@ -146,7 +151,7 @@
     .about-photo { max-width: 340px; }
     section { padding: 60px 0; }
     .role { grid-template-columns: 1fr; gap: 4px; }
-    .gallery { grid-auto-columns: 70%; }
+    .gallery, .reels { grid-auto-columns: 70%; }
     .stats { gap: 16px 28px; margin-top: 32px; }
     .stats b { font-size: 24px; }
   }
@@ -161,6 +166,7 @@
     <nav>
       <ul>
         <li><a href="#work">Work</a></li>
+        <li><a href="#reels">Reels</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -201,38 +207,38 @@
       <div class="section-head">
         <div class="eyebrow">Selected work</div>
         <h2>Content I've planned, written and designed</h2>
-        <p>A look at recent monthly campaigns for my clients: strategy, copy, graphics, reels and captions, delivered ready to post. Tap any image to see it bigger.</p>
+        <p>A look at recent monthly campaigns for clients in the US and Australia: strategy, copy, graphics, reels and captions, delivered ready to post. Tap any image to see it bigger.</p>
       </div>
 
       <article class="project">
         <div class="project-head">
           <div>
-            <div class="eyebrow">Personal brand · Instagram</div>
-            <h3>Elle Steele</h3>
-            <p class="client">Psychic, strategist, former Paralympian and High Priestess</p>
+            <div class="eyebrow">AUS client · Instagram</div>
+            <h3>Personal brand: business coach &amp; intuitive</h3>
+            <p class="client">A personal brand where business strategy meets intuition</p>
             <div class="tags"><span class="tag">Content strategy</span><span class="tag">Carousels</span><span class="tag">Reels</span><span class="tag">Brand voice</span></div>
           </div>
           <div>
-            <p>Elle's brand sits where business, money and magic meet. I plan her feed month by month so every post has a job: building trust, expanding thinking, or opening a door to one of her offers.</p>
+            <p>This brand sits where business, money and magic meet. I plan the feed month by month so every post has a job: building trust, expanding thinking, or opening a door to one of the client's offers.</p>
             <ul class="did">
               <li>Monthly content calendars with a planned feed grid, alternating text and photo tiles</li>
-              <li>Carousels, static tiles and captions written in Elle's own voice</li>
+              <li>Carousels, static tiles and captions written in the client's own voice</li>
               <li>Reel scripts and full edit kits: hooks, shot lists, on-screen text and overlays</li>
               <li>Engagement mechanics for every post: DM keywords, story stickers, pinned posts</li>
             </ul>
           </div>
         </div>
-        <div class="gallery" data-name="Elle Steele">
-          <button><img src="images/elle-2.jpg" alt="Elle Steele carousel cover: Hi, I'm Elle" loading="lazy"></button>
-          <button><img src="images/elle-1.jpg" alt="Elle Steele carousel: Do the audit nobody wants to do" loading="lazy"></button>
-          <button><img src="images/elle-3.jpg" alt="Elle Steele tile: Not everything needs to be healed before 31 December" loading="lazy"></button>
-          <button><img src="images/elle-4.jpg" alt="Elle Steele carousel: Is it a strategy problem or an energy problem?" loading="lazy"></button>
-          <button><img src="images/elle-6.jpg" alt="Elle Steele tile: You don't have to be grateful for every hard thing" loading="lazy"></button>
-          <button><img src="images/elle-7.jpg" alt="Elle Steele carousel: A good reading should leave you with more authority" loading="lazy"></button>
-          <button><img src="images/elle-5.jpg" alt="Elle Steele carousel: The longest day is also the day the light starts leaving" loading="lazy"></button>
-          <button><img src="images/elle-8.jpg" alt="Elle Steele carousel: Your word for 2027 doesn't have to be soft" loading="lazy"></button>
-          <button class="tall"><img src="images/reel-1.jpg" alt="Elle Steele reel cover: I don't want another habit. I want a ritual." loading="lazy"></button>
-          <button class="tall"><img src="images/elle-9.jpg" alt="Elle Steele reel cover: Things I'm not taking into 2027" loading="lazy"></button>
+        <div class="gallery" data-name="AUS client · Personal brand">
+          <button><img src="images/elle-2.jpg" alt="carousel cover: Hi, I'm [client]" loading="lazy"></button>
+          <button><img src="images/elle-1.jpg" alt="carousel: Do the audit nobody wants to do" loading="lazy"></button>
+          <button><img src="images/elle-3.jpg" alt="tile: Not everything needs to be healed before 31 December" loading="lazy"></button>
+          <button><img src="images/elle-4.jpg" alt="carousel: Is it a strategy problem or an energy problem?" loading="lazy"></button>
+          <button><img src="images/elle-6.jpg" alt="tile: You don't have to be grateful for every hard thing" loading="lazy"></button>
+          <button><img src="images/elle-7.jpg" alt="carousel: A good reading should leave you with more authority" loading="lazy"></button>
+          <button><img src="images/elle-5.jpg" alt="carousel: The longest day is also the day the light starts leaving" loading="lazy"></button>
+          <button><img src="images/elle-8.jpg" alt="carousel: Your word for 2027 doesn't have to be soft" loading="lazy"></button>
+          <button class="tall"><img src="images/reel-1.jpg" alt="reel cover: I don't want another habit. I want a ritual." loading="lazy"></button>
+          <button class="tall"><img src="images/elle-9.jpg" alt="reel cover: Things I'm not taking into 2027" loading="lazy"></button>
         </div>
         <p class="hint">Scroll sideways for more →</p>
       </article>
@@ -240,41 +246,53 @@
       <article class="project">
         <div class="project-head">
           <div>
-            <div class="eyebrow">Marketing agency · IG, Facebook & LinkedIn</div>
-            <h3>SG Brand Management</h3>
-            <p class="client">A Detroit "CMO for hire" agency for small businesses and nonprofits</p>
+            <div class="eyebrow">US client · IG, Facebook &amp; LinkedIn</div>
+            <h3>Marketing agency</h3>
+            <p class="client">A "CMO for hire" agency for small businesses and nonprofits</p>
             <div class="tags"><span class="tag">Campaigns</span><span class="tag">Graphic design</span><span class="tag">Copywriting</span></div>
           </div>
           <div>
-            <p>"The December Edition": a holiday campaign designed like a luxury magazine, built to keep SGBM visible during the month when Q1 decisions actually get made.</p>
+            <p>An ongoing, editorial-style feed that positions the agency as the strategic partner business owners hand their marketing to, from brand education to seasonal campaigns.</p>
             <ul class="did">
-              <li>A nine-post monthly campaign mixing Motivational Mondays, sales, educational and seasonal posts</li>
+              <li>Monthly campaigns mixing Motivational Mondays, sales, educational and seasonal posts</li>
               <li>Editorial-style graphics using the brand's own photo library for a consistent feed</li>
               <li>Captions with a single clear call to action ("DM READY") across every sales post</li>
               <li>Platform notes for LinkedIn, ready to load straight into the scheduler</li>
             </ul>
           </div>
         </div>
-        <div class="gallery" data-name="SG Brand Management">
-          <button><img src="images/sgbm-1.jpg" alt="SGBM: Your January clients are choosing someone right now" loading="lazy"></button>
-          <button><img src="images/sgbm-2.jpg" alt="SGBM: Most brands start planning January in January. Ours launch in it." loading="lazy"></button>
-          <button><img src="images/sgbm-3.jpg" alt="SGBM Motivational Monday: The year isn't over. You're just tired." loading="lazy"></button>
-          <button><img src="images/sgbm-4.jpg" alt="SGBM: The most scrolled-past post of the season" loading="lazy"></button>
-          <button><img src="images/sgbm-5.jpg" alt="SGBM: The gift your business has been quietly asking for" loading="lazy"></button>
-          <button><img src="images/sgbm-6.jpg" alt="SGBM: 2027 won't be different. You will be." loading="lazy"></button>
+        <div class="gallery" data-name="US client · Marketing agency">
+          <button><img src="images/sgbm-01.jpg" alt="Marketing agency post: Hello December" loading="lazy"></button>
+          <button><img src="images/sgbm-02.jpg" alt="Marketing agency post: Most brands start planning January in January" loading="lazy"></button>
+          <button><img src="images/sgbm-03.jpg" alt="Marketing agency post: Your January clients are choosing someone right now" loading="lazy"></button>
+          <button><img src="images/sgbm-04.jpg" alt="Marketing agency post: Quiet seasons build loud brands" loading="lazy"></button>
+          <button><img src="images/sgbm-05.jpg" alt="Marketing agency post: The gift your business has been quietly asking for" loading="lazy"></button>
+          <button><img src="images/sgbm-06.jpg" alt="Marketing agency post: Visibility does not happen by accident" loading="lazy"></button>
+          <button><img src="images/sgbm-07.jpg" alt="Marketing agency post: Do what you do best. Let us handle the rest." loading="lazy"></button>
+          <button><img src="images/sgbm-08.jpg" alt="Marketing agency post: Growth starts with strategy" loading="lazy"></button>
+          <button><img src="images/sgbm-09.jpg" alt="Marketing agency post: You cannot do it all" loading="lazy"></button>
+          <button><img src="images/sgbm-10.jpg" alt="Marketing agency post: Why most law firms struggle to stay visible online" loading="lazy"></button>
+          <button><img src="images/sgbm-11.jpg" alt="Marketing agency post: The year isn't over. You're just tired." loading="lazy"></button>
+          <button><img src="images/sgbm-12.jpg" alt="Marketing agency post: The most scrolled-past post of the season" loading="lazy"></button>
+          <button><img src="images/sgbm-13.jpg" alt="Marketing agency post: Whatever you tolerated in 2026 became your standard" loading="lazy"></button>
+          <button><img src="images/sgbm-14.jpg" alt="Marketing agency post: 2027 won't be different. You will be." loading="lazy"></button>
+          <button><img src="images/sgbm-15.jpg" alt="Marketing agency post: Merry Christmas" loading="lazy"></button>
+          <button><img src="images/sgbm-16.jpg" alt="Marketing agency post: Election Day" loading="lazy"></button>
+          <button><img src="images/sgbm-17.jpg" alt="Marketing agency post: Agency post" loading="lazy"></button>
         </div>
+        <p class="hint">Scroll sideways for more →</p>
       </article>
 
       <article class="project">
         <div class="project-head">
           <div>
-            <div class="eyebrow">Nonprofit · Advocacy campaign</div>
-            <h3>We The People of Detroit</h3>
-            <p class="client">A community organization fighting for water justice in Detroit</p>
+            <div class="eyebrow">US client · Advocacy campaign</div>
+            <h3>Community nonprofit</h3>
+            <p class="client">A community organization fighting for water justice</p>
             <div class="tags"><span class="tag">Advocacy</span><span class="tag">Data storytelling</span><span class="tag">Research</span></div>
           </div>
           <div>
-            <p>Bold, fact-checked social content for the Affordable Water Now campaign, turning policy and statistics into posts people stop for, share and act on.</p>
+            <p>Bold, fact-checked social content for a water affordability campaign, turning policy and statistics into posts people stop for, share and act on.</p>
             <ul class="did">
               <li>Big-number graphics that make complex legislation easy to understand</li>
               <li>Every fact sourced and cited, with "before posting" checks for anything that could change</li>
@@ -283,22 +301,43 @@
             </ul>
           </div>
         </div>
-        <div class="gallery" data-name="We The People of Detroit">
-          <button><img src="images/wpd-4.jpg" alt="WPD: 0 hearings for Affordable Water Now" loading="lazy"></button>
-          <button><img src="images/wpd-5.jpg" alt="WPD carousel: 2–3% of income cap on water bills" loading="lazy"></button>
-          <button><img src="images/wpd-1.jpg" alt="WPD: 14 weeks of mapping water justice" loading="lazy"></button>
-          <button><img src="images/wpd-2.jpg" alt="WPD Motivational Monday: Grace Lee Boggs quote" loading="lazy"></button>
-          <button><img src="images/wpd-3.jpg" alt="WPD: 5 ways to keep your pipes from freezing" loading="lazy"></button>
-          <button><img src="images/wpd-6.jpg" alt="WPD: 60,000 households qualify, 4,709 got in" loading="lazy"></button>
+        <div class="gallery" data-name="US client · Nonprofit">
+          <button><img src="images/wpd-01.jpg" alt="Nonprofit advocacy post 1" loading="lazy"></button>
+          <button><img src="images/wpd-02.jpg" alt="Nonprofit advocacy post 2" loading="lazy"></button>
+          <button><img src="images/wpd-03.jpg" alt="Nonprofit advocacy post 3" loading="lazy"></button>
+          <button><img src="images/wpd-04.jpg" alt="Nonprofit advocacy post 4" loading="lazy"></button>
+          <button><img src="images/wpd-05.jpg" alt="Nonprofit advocacy post 5" loading="lazy"></button>
+          <button><img src="images/wpd-06.jpg" alt="Nonprofit advocacy post 6" loading="lazy"></button>
+          <button><img src="images/wpd-07.jpg" alt="Nonprofit advocacy post 7" loading="lazy"></button>
+          <button><img src="images/wpd-08.jpg" alt="Nonprofit advocacy post 8" loading="lazy"></button>
+          <button><img src="images/wpd-09.jpg" alt="Nonprofit advocacy post 9" loading="lazy"></button>
+          <button><img src="images/wpd-10.jpg" alt="Nonprofit advocacy post 10" loading="lazy"></button>
+          <button><img src="images/wpd-11.jpg" alt="Nonprofit advocacy post 11" loading="lazy"></button>
+          <button><img src="images/wpd-12.jpg" alt="Nonprofit advocacy post 12" loading="lazy"></button>
+          <button><img src="images/wpd-13.jpg" alt="Nonprofit advocacy post 13" loading="lazy"></button>
+          <button><img src="images/wpd-14.jpg" alt="Nonprofit advocacy post 14" loading="lazy"></button>
+          <button><img src="images/wpd-15.jpg" alt="Nonprofit advocacy post 15" loading="lazy"></button>
+          <button><img src="images/wpd-16.jpg" alt="Nonprofit advocacy post 16" loading="lazy"></button>
+          <button><img src="images/wpd-17.jpg" alt="Nonprofit advocacy post 17" loading="lazy"></button>
+          <button><img src="images/wpd-18.jpg" alt="Nonprofit advocacy post 18" loading="lazy"></button>
+          <button><img src="images/wpd-19.jpg" alt="Nonprofit advocacy post 19" loading="lazy"></button>
+          <button><img src="images/wpd-20.jpg" alt="Nonprofit advocacy post 20" loading="lazy"></button>
+          <button><img src="images/wpd-21.jpg" alt="Nonprofit advocacy post 21" loading="lazy"></button>
+          <button><img src="images/wpd-22.jpg" alt="Nonprofit advocacy post 22" loading="lazy"></button>
+          <button><img src="images/wpd-23.jpg" alt="Nonprofit advocacy post 23" loading="lazy"></button>
+          <button><img src="images/wpd-24.jpg" alt="Nonprofit advocacy post 24" loading="lazy"></button>
+          <button><img src="images/wpd-25.jpg" alt="Nonprofit advocacy post 25" loading="lazy"></button>
+          <button><img src="images/wpd-26.jpg" alt="Nonprofit advocacy post 26" loading="lazy"></button>
         </div>
+        <p class="hint">Scroll sideways for more →</p>
       </article>
 
       <article class="project">
         <div class="project-head">
           <div>
-            <div class="eyebrow">Law firm · Instagram & Facebook</div>
-            <h3>Great Lakes Legal Group</h3>
-            <p class="client">A Michigan law firm covering business, estate planning and litigation</p>
+            <div class="eyebrow">US client · Instagram &amp; Facebook</div>
+            <h3>Law firm</h3>
+            <p class="client">A law firm covering business, estate planning and litigation</p>
             <div class="tags"><span class="tag">Educational content</span><span class="tag">Carousels</span><span class="tag">Lead generation</span></div>
           </div>
           <div>
@@ -311,15 +350,34 @@
             </ul>
           </div>
         </div>
-        <div class="gallery" data-name="Great Lakes Legal Group">
-          <button><img src="images/gllg-1.jpg" alt="GLLG: 4 texts you'll get this December. None of them are real." loading="lazy"></button>
-          <button><img src="images/gllg-5.jpg" alt="GLLG: A guest slips on your icy front steps. Who pays?" loading="lazy"></button>
-          <button><img src="images/gllg-2.jpg" alt="GLLG: Santa checks his list twice" loading="lazy"></button>
-          <button><img src="images/gllg-3.jpg" alt="GLLG: 20 days left in 2026" loading="lazy"></button>
-          <button><img src="images/gllg-4.jpg" alt="GLLG: The most thoughtful gift you'll give this year" loading="lazy"></button>
-          <button><img src="images/gllg-6.jpg" alt="GLLG: Everyone's at the same table this week" loading="lazy"></button>
+        <div class="gallery" data-name="US client · Law firm">
+          <button><img src="images/gllg-1.jpg" alt="Law firm post: 4 texts you'll get this December. None of them are real." loading="lazy"></button>
+          <button><img src="images/gllg-5.jpg" alt="Law firm post: A guest slips on your icy front steps. Who pays?" loading="lazy"></button>
+          <button><img src="images/gllg-2.jpg" alt="Law firm post: Santa checks his list twice" loading="lazy"></button>
+          <button><img src="images/gllg-3.jpg" alt="Law firm post: 20 days left in 2026" loading="lazy"></button>
+          <button><img src="images/gllg-4.jpg" alt="Law firm post: The most thoughtful gift you'll give this year" loading="lazy"></button>
+          <button><img src="images/gllg-6.jpg" alt="Law firm post: Everyone's at the same table this week" loading="lazy"></button>
         </div>
       </article>
+    </div>
+  </section>
+
+  <!-- REELS -->
+  <section id="reels">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Reels</div>
+        <h2>Short-form video</h2>
+        <p>Reels I've produced for clients, from launch announcements to brand education. Tap to play with sound.</p>
+      </div>
+      <div class="reels">
+        <figure><video src="reels/launch.mp4" poster="reels/launch.jpg" controls playsinline preload="none"></video><figcaption><b>Launch announcement</b>Events client</figcaption></figure>
+        <figure><video src="reels/consistency.mp4" poster="reels/consistency.jpg" controls playsinline preload="none"></video><figcaption><b>Your logo is not your brand</b>US client · Marketing agency</figcaption></figure>
+        <figure><video src="reels/dont-let-strategy-fall.mp4" poster="reels/dont-let-strategy-fall.jpg" controls playsinline preload="none"></video><figcaption><b>Don't let your marketing fall flat</b>US client · Marketing agency</figcaption></figure>
+        <figure><video src="reels/not-your-job.mp4" poster="reels/not-your-job.jpg" controls playsinline preload="none"></video><figcaption><b>Business owners, stop apologizing</b>US client · Marketing agency</figcaption></figure>
+        <figure><video src="reels/why-join-rich-witch.mp4" poster="reels/why-join-rich-witch.jpg" controls playsinline preload="none"></video><figcaption><b>Why join the program?</b>AUS client · Personal brand</figcaption></figure>
+      </div>
+      <p class="hint">Scroll sideways for more →</p>
     </div>
   </section>
 
