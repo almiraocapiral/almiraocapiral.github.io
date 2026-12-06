@@ -123,6 +123,10 @@
   .contact h2 { font-size: clamp(32px, 5vw, 52px); margin-bottom: 14px; }
   .contact p { color: var(--muted); margin: 0 auto 30px; max-width: 50ch; font-size: 17px; }
   .contact .btns { justify-content: center; }
+  .socials { display:flex; justify-content:center; gap:22px; margin-top:28px; flex-wrap:wrap; }
+  .socials a { color:var(--muted); text-decoration:none; font-weight:500; }
+  .socials a:hover { color:var(--accent); }
+  footer a { color:inherit; }
   footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; text-align: center; }
 
   /* Lightbox */
@@ -386,11 +390,16 @@
         <a class="btn primary" href="mailto:almiraocapiral@gmail.com">almiraocapiral@gmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/miracapiral/" target="_blank" rel="noopener">Connect on LinkedIn</a>
       </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/miracapiral/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/mirscapiral/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/miracapiral/" target="_blank" rel="noopener">Facebook</a>
+      </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap">© <span id="year"></span> Almira Capiral · Baguio City, Philippines</div></footer>
+<footer><div class="wrap">© <span id="year"></span> Almira Capiral · Baguio City, Philippines · <a href="mailto:almiraocapiral@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/miracapiral/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/mirscapiral/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/miracapiral/" target="_blank" rel="noopener">Facebook</a></div></footer>
 
 <dialog id="lb" aria-label="Image viewer">
   <img id="lbImg" alt="">
